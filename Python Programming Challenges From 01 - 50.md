@@ -1,4 +1,4 @@
-# 50 More Python Programming Challenges (01–50: Basic to Advanced)
+# 50 Python Programming Challenges (01–50: Basic to Advanced)
 
 A curated collection of 50 Python programming challenges arranged progressively from fundamental syntax to advanced algorithms and data structures. Each challenge includes a clear problem statement, a step-by-step approach prompt, and an example—without giving away the code solution.
 
